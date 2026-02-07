@@ -1,0 +1,8 @@
+<svg width="240" height="60" viewBox="0 0 240 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="30" cy="30" r="30" fill="#0A66FF"></circle>
+  <!-- Correct lightning bolt -->
+  <path d="M34.5 14L20 31H29L24 46L39 29H30L34.5 14Z" fill="white"></path>
+  <text x="70" y="40" font-family="Inter, Arial, Helvetica, sans-serif" font-size="34" font-weight="600" fill="#111111">
+    SkillPath
+  </text>
+</svg>
